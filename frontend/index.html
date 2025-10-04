@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Universal Web Scraper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Universal Web Scraper</h1>
+
+        <div class="input-section">
+            <label>Website URL to Scrape:</label>
+            <input type="url" id="websiteUrl" placeholder="https://example.com">
+
+            <label>Google Sheet URL:</label>
+            <input type="url" id="sheetUrl" placeholder="https://docs.google.com/spreadsheets/d/...">
+        </div>
+
+        <div class="options-section">
+            <h3>What to Scrape:</h3>
+            <input type="checkbox" id="text" checked> <label>Text Content</label><br>
+            <input type="checkbox" id="links"> <label>Links</label><br>
+            <input type="checkbox" id="images"> <label>Images</label><br>
+            <input type="checkbox" id="tables"> <label>Tables</label><br>
+        </div>
+
+        <button onclick="startScraping()">Start Scraping</button>
+        <div id="status"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

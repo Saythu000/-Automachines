@@ -1,0 +1,7 @@
+automation_env/
+__pycache__/
+*.pyc
+google_auth/credentials.json
+drivers/
+*.log
+.env
